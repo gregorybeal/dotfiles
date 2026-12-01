@@ -82,7 +82,6 @@ dotfiles/
 ├── windows/royalts/             WSL: Royal TS for Windows Dynamic Folder script — frtsx drives it via rtscli.exe
 ├── mac/Brewfile                 installs dev tools + GUI apps on Mac (brew bundle)
 ├── mac/macos-defaults.sh        applies macOS system preferences
-├── mac/enable-touchid-sudo.sh   enables Touch ID for sudo (run via `make touchid`)
 ├── mac/frtsx-launch.sh          global-hotkey launcher for the frtsx register picker (Ghostty window)
 ├── mac/alfred/                  Alfred → Royal TSX register/store workflows (see its README)
 ├── mac/royaltsx/                RoyalJSON dynamic-folder generator for Royal TSX (see its README)

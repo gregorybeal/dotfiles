@@ -204,9 +204,6 @@ keybind = cmd+shift+comma=reload_config
 # Clear scrollback + screen
 keybind = cmd+k=clear_screen
 
-# Enable touch id for sudo operations on MacOS
-macos-auto-secure-input = false
-
 # ───────────────────────────────────────────────────────────────
 #  Notes
 #  - Inside tmux, tmux intercepts keys first, so the split/tab

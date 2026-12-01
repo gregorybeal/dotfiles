@@ -65,11 +65,6 @@ if [ "$PLATFORM" = "mac" ]; then
     if [ -n "$brew_prefix" ]; then
         chmod g-w,o-w "$brew_prefix/share/zsh" "$brew_prefix/share/zsh/site-functions" 2>/dev/null || true
     fi
-
-    # Enable Touch ID for sudo (works in Ghostty + tmux). Runs after brew so
-    # pam-reattach is available for the tmux path.
-    echo ""
-    "$SCRIPT_DIR/mac/enable-touchid-sudo.sh" || echo "Touch ID setup hit an error — run 'make touchid' to retry."
 fi
 
 # --- Linux: install packages ---
